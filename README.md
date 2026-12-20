@@ -7,7 +7,7 @@ myself: code, database, Linux server and security.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Tenis Liga Prečko](https://github.com/PeeroZg/tenisligaprecko-case-study) | League and court-booking platform for a tennis club, 2,700+ matches recorded | PHP 8, MariaDB, vanilla JS, Ubuntu VPS |
+| [Tenis Liga Prečko](https://github.com/PeeroZg/tenisligaprecko-case-study) | League and court-booking platform for a tennis club, 10,000+ court bookings, 2,800+ matches | PHP 8, MariaDB, vanilla JS, Ubuntu VPS |
 | [Ekspedit Periodike](https://github.com/PeeroZg/ekspedit-case-study) | Internal app for the National and University Library in Zagreb, used daily since May 2026 | PHP 8, MySQL, JavaScript |
 | [Damir CRM](https://github.com/PeeroZg/damir-crm) | Sales CRM with deal pipeline, offers, PDF export and REST API, 77 tests | Laravel 13, Tailwind, Alpine.js |
 | [Parcel Tracking Dashboard](https://github.com/PeeroZg/parcel-tracking-dashboard) | Parcel list and tracking history with server-side filters | Nuxt 4, TypeScript, PostgreSQL |
